@@ -4,13 +4,19 @@ from pydantic import BaseModel
 from review import review_code
 
 app = FastAPI()
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=[
+        "http://localhost:5173",
+        "https://ai-code-reviewer-deva271205.vercel.app",
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+
 class CodeRequest(BaseModel):
     code: str
 
