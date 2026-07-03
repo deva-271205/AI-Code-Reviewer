@@ -112,7 +112,7 @@ npm run dev
 
 ## 👨‍💻 Author
 
-**Mohammed Asif**
+**Devaraj**
 
 Electronics and Communication Engineering
 
