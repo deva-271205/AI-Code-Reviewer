@@ -1,119 +1,85 @@
 # 🤖 AI Code Reviewer
 
-> An AI-powered code review platform built using **React**, **FastAPI**, and **Google Gemini AI**.
+An AI-powered web application that reviews source code using Google's Gemini AI.
+
+## 🚀 Live Demo
+
+Frontend:
+https://ai-code-reviewer-nine-orcin.vercel.app
+
+Backend API:
+https://ai-code-reviewer-uvyv.onrender.com
 
 ---
 
-## 🚀 Features
+## ✨ Features
 
-- ✅ AI-powered code review
-- ✅ Detects bugs and logical issues
-- ✅ Performance analysis
-- ✅ Security recommendations
-- ✅ Best coding practices
-- ✅ Improved code suggestions
-- ✅ Monaco Editor (VS Code editor)
-- ✅ Markdown rendering
-- ✅ Copy review to clipboard
-- ✅ Responsive dark UI
+- AI-powered code review
+- Code quality analysis
+- Bug detection
+- Performance suggestions
+- Security recommendations
+- Best practices
+- Improved code generation
+- Monaco Code Editor
+- Copy review button
+- Responsive UI
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠 Tech Stack
 
 ### Frontend
-- React
+- React.js
 - Vite
 - Axios
 - Monaco Editor
-- React Markdown
 
 ### Backend
 - FastAPI
 - Python
 - Google Gemini API
-- Uvicorn
+
+### Deployment
+- Vercel
+- Render
 
 ---
 
 ## 📂 Project Structure
 
-```
 AI-Code-Reviewer/
-│
-├── backend/
-│   ├── app.py
-│   ├── review.py
-│   ├── .env
-│   └── requirements.txt
-│
+
 ├── frontend/
-│   ├── src/
-│   │   ├── components/
-│   │   ├── services/
-│   │   ├── App.jsx
-│   │   └── App.css
-│   └── package.json
-│
+
+├── backend/
+
 └── README.md
-```
 
 ---
 
 ## ⚙️ Installation
 
-### Backend
-
-```bash
-cd backend
-
-python -m venv venv
-
-venv\Scripts\activate
-
-pip install -r requirements.txt
-
-uvicorn app:app --reload
-```
-
 ### Frontend
 
 ```bash
 cd frontend
-
 npm install
-
 npm run dev
 ```
 
----
+### Backend
 
-## 📸 Screenshots
-
-### Home Page
-
-> *(Add a screenshot named `home.png` inside a folder called `screenshots`.)*
-
-### AI Review
-
-> *(Add another screenshot named `review.png` inside the same folder.)*
-
----
-
-## 💡 Future Improvements
-
-- User authentication
-- Review history
-- Multiple programming language templates
-- Download review as PDF
-- Syntax highlighting for AI suggestions
-
----
+```bash
+cd backend
+pip install -r requirements.txt
+uvicorn app:app --reload
+```
 
 ## 👨‍💻 Author
 
 **Devaraj**
 
-Electronics and Communication Engineering
+Electronics and Communication Engineering (ECE)
 
-Passionate about Embedded Systems, AI, Robotics, and Full-Stack Development.
+SC Engineering College
