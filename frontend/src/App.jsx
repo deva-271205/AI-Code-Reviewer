@@ -26,8 +26,30 @@ function App() {
 
       setReview(result);
     } catch (error) {
-      console.error(error);
-      setReview("❌ Error connecting to backend.");
+      console.error("Full Error:", error);
+
+      if (error.response) {
+        console.error("Response Data:", error.response.data);
+        console.error("Status:", error.response.status);
+
+        setReview(
+          `❌ Backend Error (${error.response.status})\n\n${JSON.stringify(
+            error.response.data,
+            null,
+            2
+          )}`
+        );
+      } else if (error.request) {
+        console.error("No response received:", error.request);
+
+        setReview(
+          "❌ No response received from the backend.\n\nThe backend may be sleeping (Render Free Tier) or blocked by CORS."
+        );
+      } else {
+        console.error("Error Message:", error.message);
+
+        setReview(`❌ ${error.message}`);
+      }
     } finally {
       setLoading(false);
     }
